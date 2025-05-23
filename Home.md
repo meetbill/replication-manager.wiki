@@ -1,4 +1,4 @@
-Welcome to the replication-manager wiki!
+替代老旧的MHA，流行的方案有以下几种
 
-相关项目:
-https://github.com/openark/orchestrator
+（1）replication manager:(https://github.com/signal18/replication-manager)
+（2）orchestrator(https://github.com/github/orchestrator) 已归档了
